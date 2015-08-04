@@ -1,5 +1,5 @@
 
-|User        |
+|User  :bust_in_silhouette:     |
 |:----------:|
 |Name        |
 |Email       |
