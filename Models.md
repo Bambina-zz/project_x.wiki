@@ -1,1 +1,6 @@
-Welcome to the project_x wiki!
+|User        |
+|:-----------|
+|Name        |
+|Email       |
+|Password    |
+
