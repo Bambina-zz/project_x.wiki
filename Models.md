@@ -10,7 +10,6 @@
 |Name        |
 |Url         |
 |User_id     |
-|Item_id     |
 
 |Item        |
 |:-----------|
