@@ -1,7 +1,7 @@
 
-|User        |     |       |
-|:-----------|     |:------|
-|Name        |     |       |
+|User        |
+|:-----------|
+|Name        |
 |Email       |
 |Password    |
 
@@ -12,5 +12,10 @@
 |User_id     |
 |Item_id     |
 
+|Item        |
+|:-----------|
+|Name        |
+|List_id     |
+|Done_flg    |
 
 
