@@ -11,7 +11,7 @@
 |Url         |
 |User_id     |
 
-|Item        |
+|Item    :heavy_check_mark:    |
 |:----------:|
 |Name        |
 |List_id     |
