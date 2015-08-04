@@ -1,18 +1,18 @@
 
 |User        |
-|:-----------|
+|:----------:|
 |Name        |
 |Email       |
 |Password    |
 
 |List        |
-|:-----------|
+|:----------:|
 |Name        |
 |Url         |
 |User_id     |
 
 |Item        |
-|:-----------|
+|:----------:|
 |Name        |
 |List_id     |
 |Done_flg    |
