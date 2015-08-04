@@ -5,7 +5,7 @@
 |Email       |
 |Password    |
 
-|List        |
+|List    :clipboard:    |
 |:----------:|
 |Name        |
 |Url         |
