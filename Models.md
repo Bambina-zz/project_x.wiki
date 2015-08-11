@@ -1,20 +1,20 @@
 
-|User  :bust_in_silhouette:     |
+|users  :bust_in_silhouette:     |
 |:----------:|
-|Name        |
-|Email       |
-|Password    |
+|name        |
+|email       |
+|password    |
 
-|List    :clipboard:    |
+|lists    :clipboard:    |
 |:----------:|
-|Name        |
-|Url         |
-|User_id     |
+|name        |
+|shared_hash        |
+|owner       |
 
-|Item    :heavy_check_mark:    |
+|items    :heavy_check_mark:    |
 |:----------:|
-|Name        |
-|List_id     |
-|Done_flg    |
+|name        |
+|list_id     |
+|done    |
 
 
