@@ -5,16 +5,16 @@
 |email       |
 |password    |
 
-|lists    :clipboard:    |
+|errands    :clipboard:    |
 |:----------:|
 |name        |
 |shared_hash        |
 |owner       |
 
-|items    :heavy_check_mark:    |
+|tasks    :heavy_check_mark:    |
 |:----------:|
 |name        |
-|list_id     |
+|errand_id     |
 |done    |
 
 
