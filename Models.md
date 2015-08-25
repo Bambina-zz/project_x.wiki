@@ -9,7 +9,7 @@
 |:----------:|
 |name        |
 |shared_hash        |
-|owner       |
+|owner_id       |
 
 |tasks    :heavy_check_mark:    |
 |:----------:|
